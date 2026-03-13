@@ -33,6 +33,15 @@ $ parokay records.json              # writes records.parquet
 $ parokay records.json -o out.parquet  # writes out.parquet
 ```
 
+## Testing
+
+Install dev dependencies and run the test suite:
+
+```
+$ uv sync --extra dev
+$ uv run pytest
+```
+
 ## Additional Documentation and Acknowledgments
 
 * Built with [PyArrow](https://arrow.apache.org/docs/python/)
