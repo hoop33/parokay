@@ -8,6 +8,11 @@ import pyarrow.parquet as pq
 
 
 def main():
+    """Convert a JSON file to Parquet format.
+
+    Reads a JSON file containing a single object or array of objects,
+    converts it to an Arrow table, and writes it as a Parquet file.
+    """
     parser = argparse.ArgumentParser(description="Convert a JSONL file to Parquet format")
     parser.add_argument("input", help="Path to the input JSON file")
     parser.add_argument(
