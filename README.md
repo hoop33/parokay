@@ -45,3 +45,10 @@ $ uv run pytest
 ## Additional Documentation and Acknowledgments
 
 * Built with [PyArrow](https://arrow.apache.org/docs/python/)
+
+## License
+
+Copyright © 2026 Rob Warner
+
+Licensed under the [MIT License](https://hoop33.mit-license.org/)
+
